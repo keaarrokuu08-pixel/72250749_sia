@@ -1,0 +1,113 @@
+
+/* Pengaturan dasar */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Times New Roman", serif;
+    font-size: 16px;
+    margin: 0;
+    padding: 20px;
+    background-color: #f4f6f9;
+    color: #333;
+}
+
+/* Judul */
+h2 {
+    color: #243b64;
+    margin-bottom: 20px;
+}
+
+/* Navigasi */
+nav {
+    background-color: #243b64;
+    color: white;
+    padding: 15px 20px;
+    border-radius: 8px;
+}
+
+nav h3 {
+    margin-top: 0;
+}
+
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    list-style: none;
+    padding: 0;
+    margin-bottom: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Formulir */
+form {
+    margin: 15px 0;
+}
+
+input,
+select {
+    font-family: "Times New Roman", serif;
+    font-size: 16px;
+    padding: 9px;
+    margin-top: 5px;
+    border: 1px solid #999;
+    border-radius: 5px;
+}
+
+/* Tombol */
+button {
+    font-family: "Times New Roman", serif;
+    font-size: 16px;
+    background-color: #243b64;
+    color: white;
+    padding: 9px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #36598f;
+}
+
+/* Tabel */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    margin-top: 15px;
+    border: 2px solid #333;
+}
+
+th,
+td {
+    border: 1.5px solid #333;
+    padding: 10px;
+    text-align: left;
+    font-family: "Times New Roman", serif;
+    font-size: 16px;
+}
+
+th {
+    background-color: #243b64;
+    color: white;
+    font-weight: bold;
+}
+
+/* Footer */
+footer {
+    margin-top: 30px;
+    padding: 15px;
+    text-align: center;
+    color: #666;
+}
